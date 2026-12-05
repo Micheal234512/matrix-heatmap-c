@@ -1,7 +1,0 @@
-{
-	"InstallScripts" : 
-	[
-		"C:/wrk/matrix-heatmap-c/build/cmake_install.cmake"
-	],
-	"Parallel" : false
-}
