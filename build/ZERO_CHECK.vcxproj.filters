@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\wrk\matrix-heatmap-c\build\CMakeFiles\a282643bfffbfae3e2a6fa22b20e970d\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{44111573-DB63-304E-B0FE-24FFB6E2048B}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

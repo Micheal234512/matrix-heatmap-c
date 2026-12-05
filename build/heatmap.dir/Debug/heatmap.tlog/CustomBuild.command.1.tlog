@@ -1,0 +1,10 @@
+^C:\WRK\MATRIX-HEATMAP-C\CMAKELISTS.TXT
+setlocal
+C:\w64devkit\bin\cmake.exe -SC:/wrk/matrix-heatmap-c -BC:/wrk/matrix-heatmap-c/build --check-stamp-file C:/wrk/matrix-heatmap-c/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
